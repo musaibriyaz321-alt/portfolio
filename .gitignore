@@ -1,0 +1,7 @@
+.vercel
+.env*
+
+Downloads
+.vercel
+node_modules
+.env.local
